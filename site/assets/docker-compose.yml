@@ -1,0 +1,10 @@
+version: "3.9"
+services:
+web:
+build: .
+container_name: advanced-webserver
+ports:
+- "80:80"
+volumes:
+- ./downloads:/usr/share/nginx/html/downloads:ro
+restart: unless-stopped
